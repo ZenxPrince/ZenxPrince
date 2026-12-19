@@ -118,6 +118,8 @@ I learn by breaking things down to first principles, building working prototypes
 <br/>
 <br/>
 
-<img src="https://komarev.com" alt="Profile views" />
+<img src="https://komarev.com
+?username=ZenxPrince&label=Profile+Views&color=E53E3E&style=flat-square&base=9791&abbreviated=true" alt="Profile views" />
+
 
 </div>
